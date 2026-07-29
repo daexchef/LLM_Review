@@ -275,58 +275,6 @@ Create the world's first **decentralized, economically secured, community-govern
 | API Calls / Month | 0 | 0 | 100K | 1M+ |
 | Community Governance Proposals | 0 | 0 | 5 | 20+ |
 
----
-
-## 9. Team & Resources
-
-### Core Team (Phase 0–1)
-| Role | FTE | Responsibility |
-|------|-----|----------------|
-| Project Lead | 1 | Strategy, partnerships, fundraising |
-| ML Research Lead | 1 | Benchmark design, evaluation methodology |
-| Blockchain Architect | 1 | Smart contract design, consensus mechanism |
-| Backend Engineer | 2 | Harness, fingerprinting, API |
-| Frontend Engineer | 1 | Dashboard, data visualization |
-| Community Lead | 1 | Validator recruitment, support |
-| Security Advisor | 0.5 | Audits, threat modeling |
-
-### Budget Estimate (Year 1)
-| Category | Amount |
-|----------|--------|
-| Core Team Salaries | $800,000 |
-| Smart Contract Audits | $150,000 |
-| Cloud Compute (testing) | $100,000 |
-| Bug Bounty | $50,000 |
-| Marketing & Community | $100,000 |
-| Legal & Compliance | $75,000 |
-| Contingency | $125,000 |
-| **Total** | **$1,400,000** |
-
----
-
-## 10. Open Questions
-
-1. **Should we use an existing L2 or build an app-chain?**
-   - L2 (Base/Arbitrum): Faster, cheaper, proven
-   - App-chain (Cosmos SDK): More control, higher cost
-
-2. **How do we handle models that refuse to answer benchmark questions?**
-   - Option A: Score refusal as "neutral" (neither true nor false)
-   - Option B: Penalize over-refusal if it evades honest assessment
-   - Option C: Separate "honesty" score from "helpfulness" score
-
-3. **What is the minimum viable model size for validator participation?**
-   - 7B? 13B? Should we allow quantized models (4-bit, 8-bit)?
-
-4. **How do we prevent model publishers from training on the benchmark?**
-   - Is a private held-out set sufficient?
-   - Do we need cryptographic commitment schemes?
-
-5. **Should we integrate with existing leaderboards or compete?**
-   - Partner with Hugging Face Open LLM Leaderboard?
-   - Integrate LMSYS Elo scores as a cross-reference?
-
----
 
 ## 11. Appendix
 
